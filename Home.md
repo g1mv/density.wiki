@@ -1,1 +1,1 @@
-Welcome to the libssc wiki!
+Welcome to the <b>libssc</b> wiki!
